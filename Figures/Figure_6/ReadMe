@@ -1,1 +1,5 @@
+This script plots the ensemble results of total Los Angeles region water shortage for each of the 13,312 scenarios against the 
+annual MWD import volume with a LOWESS (Locally Weighted Scatterplot Smoothing) trendline fit to the results. 
+
+Inputs:
 
