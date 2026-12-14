@@ -2,4 +2,5 @@ This script plots the ensemble results of total Los Angeles region water shortag
 annual MWD import volume with a LOWESS (Locally Weighted Scatterplot Smoothing) trendline fit to the results. 
 
 Inputs:
+worst year annual shortage volume for each scenario: worst_year_total_shortage_full_ensemblescenario.csv located in MSDLive data repository
 
