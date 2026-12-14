@@ -1,6 +1,6 @@
 # Ferencz-et_al_2026_ER_Water
 
-**Stress Testing Urban Water Security: A Sensitivity‑Based Evaluation of Drivers Water Shortage in the Los Angeles Region During Severe Drought**
+**Global sensitivity analysis of factors controlling urban water security in Los Angeles County under severe drought**
 
 Stephen B. Ferencz<sup>1\*</sup>, Chris R. Vernon Last<sup>1</sup>,  Erik Porse<sup>2</sup>, Patrick M. Reed <sup>3</sup>, and Jim Yoon<sup>1, 
 
@@ -16,10 +16,10 @@ Stephen B. Ferencz<sup>1\*</sup>, Chris R. Vernon Last<sup>1</sup>,  Erik Porse<
 Uncertainties in future water supply and demand pose major challenges for urban water systems’ ability to understand and manage risk. In regions with shared supply sources, hierarchical governance, and diverse supply portfolios, these uncertainties compound, making it difficult to characterize vulnerabilities and identify underlying drivers of water shortage risk. With multiple shared supply sources and a highly fragmented physical and institutional supply system, Los Angeles County (LAC) exemplifies these challenges. We adapt the Artes regional water supply optimization model for LAC to perform a variance‑based Sobol global sensitivity analysis to quantify how 11 uncertain supply and demand parameters influence water shortages across more than 90 water providers during severe multi‑year drought. Results show that Metropolitan Water District (MWD) imports are the most dominant single factor, even for many providers without a direct MWD connection. Groundwater yields and antecedent reservoir storage also have broad regional influence, while near-term efforts related to reuse and residential efficiency are less influential. High total‑order Sobol indices reveal that nonlinear parameter interactions, rather than single factors, drive system‑level vulnerability. Scenario analysis shows a sharp increase in shortage frequency when MWD imports fall below ~500,000 acre‑feet annually but also shows that even modest groundwater availability thresholds can substantially reduce risk. This study provides a framework for stress testing complex urban water systems to generate actionable insights into the key parameters that drive risk and inform more targeted and effective drought planning and management efforts.
 
 ## Journal reference
-_your journal reference_
+Ferencz, S. B., Vernon, C. R., Porse, E., Reed, P. M., & Yoon, J. (2026). Global sensitivity analysis of factors controlling urban water security in Los Angeles County under severe drought. Environmental Research: Water, 2(4), 045010.
 
 ## Code reference
-References for each minted software release for all code involved.  
+NA  
 
 ## Data reference
 
@@ -30,7 +30,7 @@ References for each minted software release for all code involved.
 - Geospatial data for water service boundaries. [California Drinking Water System Area Boundary Layer (SABL)](https://www.arcgis.com/home/item.html?id=b2b64ea93a954b7caab0f0999f47e019). 
 
 ### Output data
-All simulation outputs are available at:
+All simulation outputs and data necessary to reproduce our results are available at:
 Ferencz, S., Yoon, J., & Vernon, C. (2026). Sensitivity Analysis of Drivers Water Shortage in the Los Angeles Region During Drought (Version v1) [Data set]. MSD-LIVE Data Repository. https://doi.org/10.57931/3363338
 
 ## Contributing modeling software
