@@ -27,7 +27,7 @@ shortage_results['LAC'] = shortage_results.sum(axis = 1) # total regional shorta
 
 # Aggregate shortage to mwd regions: shortage aggregated to MWD wholesale regions
 path = "./Inputs/" # add absolute path to Provider_MWD_groupings.csv
-provider_groups_labels = pd.read_csv(path + "Provider_MWD_groupings_only.csv")
+provider_groups_labels = pd.read_csv(path + "Provider_MWD_groupings.csv")
 
 shortage_results_T = shortage_results.copy()
 shortage_T = shortage_results_T.transpose()
