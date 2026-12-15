@@ -8,9 +8,8 @@ import pandas as pd
 import statsmodels.api as sm
 
 # Path to Training Data 
-training_data_path = "C:/Users/fere556/OneDrive - PNNL/Documents/Artes/Artes_paper/LA_Sensitivity_Analysis_Repo/output_sobol_13312/" # add absolute path to Artes model outputs of water shortage, generated in Step 2 and processed in Step 3
-shortage_results = pd.read_csv(training_data_path + "worst_year_total_shortage_full_ensemblescenario.csv", index_col = 0) # these outputs are from Step 3
-input_features = pd.read_csv(training_data_path + "param_values_13312_sobol_HPC.csv", index_col = 0)  # these are in Step 1
+shortage_results = pd.read_csv("worst_year_total_shortage.csv", index_col = 0) # these outputs are from Step 3
+input_features = pd.read_csv("param_values_13312_sobol_HPC.csv", index_col = 0)  # these are in Step 1
 
 for i in range(len(shortage_results.iloc[:,0])):
     if sum(shortage_results.iloc[i,:].values) == 0:
@@ -24,8 +23,7 @@ input_features = input_features.dropna()
 shortage_results['LAC'] = shortage_results.sum(axis = 1) # total regional shortage = sum of individual shortage columns
 
 # Aggregate shortage to mwd regions: shortage aggregated to MWD wholesale regions
-path = "C:/Users/fere556/OneDrive - PNNL/Documents/Artes/Artes_paper/LA_Sensitivity_Analysis_Repo/GitHub/Workflow/Step_4_MLP_predictor/Inputs/" # "./Inputs/" # add absolute path to Provider_MWD_groupings.csv
-provider_groups_labels = pd.read_csv(path + "Provider_MWD_groupings.csv")
+provider_groups_labels = pd.read_csv("Provider_MWD_groupings.csv")
 
 shortage_results_T = shortage_results.copy()
 shortage_T = shortage_results_T.transpose()
