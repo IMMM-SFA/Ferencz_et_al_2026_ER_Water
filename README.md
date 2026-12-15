@@ -65,6 +65,7 @@ Use the scripts found in the `figures` directory to reproduce the figures used i
 | 3 | `Figure_3_Artes_topology_plots.py` | generates maps of node-link topology for different supply connection types
 | 4 | `Figure_4_MLP_performance_metrics.py` | boxplots of MLP emulator performance on the testing data (~2,600 scenarios) and plots 4 examples of simulated vs. emulated shortage
 | 5 | `Figure_5_shortage_maps.py` | maps of water provider shortage fractions under four example scenarios 
-| 6, 7 | `Figures_6_and_7.py` | maps of ranked ST (and optionally S1) results and distributions of ST (and optionally S1) results 
-| 8, 9 | `Figure_8_and_9.py` | shortage frequency results for providers and wholesale regions under different thresholds of MWD import, Groundwater, and Intial Reservoir Storage ranges
+| 6 | `Figure_6.py` | plot of total worst year regional shortage vs annual MWD imports with LOWESS curve
+| 7, 8 | `Figures_7_and_8.py` | maps of ranked ST (and optionally S1) results and distributions of ST (and optionally S1) results 
+| 9, 10 | `Figure_9_and_10.py` | shortage frequency results for providers and wholesale regions under different thresholds of MWD import, Groundwater, and Intial Reservoir Storage ranges
 
