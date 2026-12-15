@@ -1,4 +1,4 @@
-Generates maps of top 2 total order Sobol indices shown in Figure 7 and also violin plots of total order indices for each provider shown in Figure 8. 
+Figures_7_and_8.py: Generates maps of top 2 total order Sobol indices shown in Figure 7 and also violin plots of total order indices for each provider shown in Figure 8. 
 Small code modifications can also generate first order Sobol results for Figure 7 and 8, which are included as Supplemental figures in the paper. The 
 code plots the top 3 indices for Figure 7 and the figures in the paper only show the top 2. 
 
@@ -7,3 +7,13 @@ Inputs:
 -Artes_service_regions_updated.shp: shapefile of provider boundaries for mapping results, included in Figure_7_and_8_files folder
 -Synthetic (MLP emulator) sobol results for ST and S1 for both MWD more and less severe import ranges. Each set of results is available
 in the MSDLive data repository (https://data.msdlive.org/records/qdfq8-q9q63) and have the format: param_values_26624_sobol_emulator_mwd_higher.csv_s1.csv
+
+SA_analysis_Figure_7_subplots_c_and_f.py: Performs analysis and generates box plots shown in Figure 7c & f 
+
+Inputs: 
+-Synthetic (MLP emulator) sobol results for ST and S1 for both MWD more and less severe import ranges. Each set of results is available
+in the MSDLive data repository (https://data.msdlive.org/records/qdfq8-q9q63) and have the format: param_values_26624_sobol_emulator_mwd_higher.csv_s1.csv
+-Worst_year_total_shortage.csv
+-Artes_V0_indoor_demand_baseline.csv
+-Artes_V0_outdoor_demand_baseline_adjusted_for_reuse.csv
+=Artes_V0_supply_links_baseline.csv
