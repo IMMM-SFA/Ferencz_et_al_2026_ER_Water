@@ -6,7 +6,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from scipy.interpolate import griddata
 
-output_path = "C:/Users/fere556/OneDrive - PNNL/Documents/Artes/Artes_paper/LA_Sensitivity_Analysis_Repo/MSDLive/Ensemble_13312/output_sobol_13312/"
+output_path = "/output_sobol_13312/" # path to raw PyArtes outputs for the 13,312 simulated ensemble
 
 #%% Aggregate outputs 
 
