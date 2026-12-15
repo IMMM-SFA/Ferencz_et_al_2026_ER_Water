@@ -6,7 +6,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from scipy.interpolate import griddata
 
-output_path = "/output_sobol_13312/" # path to raw PyArtes outputs for the 13,312 simulated ensemble
+output_path = "/output_sobol_13312/" # path to raw PyArtes outputs for the 13,312 simulated ensemble, these are in the output_sobol_13312.zip in the MSDLive data repository: https://data.msdlive.org/records/qdfq8-q9q63
 
 #%% Aggregate outputs 
 
@@ -92,7 +92,7 @@ for i in range(num_scenarios):
         shortage_sensitivity_indoor.iloc[i,n] = indoor_shortage_total
         shortage_sensitivity_outdoor.iloc[i,n] = outdoor_shortage_total
 
-# Save ensemble shortage results 
+# Save agregated ensemble shortage results 
 os.chdir(output_path)
 LAC_shortage_sensitivity.to_csv("LAC_shortage_" + sim_name + ".csv")
 shortage_sensitivity_total.to_csv("total_shortage_" + sim_name + ".csv")
