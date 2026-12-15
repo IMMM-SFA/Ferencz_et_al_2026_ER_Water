@@ -2,3 +2,5 @@ Generates subplots for Figures 9 and 10 that show the fraction of scenarios exce
 Figure 9 filters by MWD annual import thresholds of 300-400, 400-500, and 500-600 k-acft (thousand acre feet). Figure 10 only shows fraction of 
 scenarios with >20% shortage but with additional filtering criteria that include initial reservoir storage and Central and Main San Gabrial groundwater
 basin annual yields. 
+
+Inputs: All necessary input files to generate figures are in the Figures_9_and_10_files directory
