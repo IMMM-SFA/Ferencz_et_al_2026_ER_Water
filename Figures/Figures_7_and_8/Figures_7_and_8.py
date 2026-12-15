@@ -9,7 +9,7 @@ import geopandas
 
 # Change to folder with Sobol results you want to plot, this example uses the MWD higher import 
 # range of 500,000 to 700,000 acre-feet/year that correspond to figures 7a-b and 8a.  
-# os.chdir("../MLP_generated_shortages/mwd_higher/") # change directory to MLP_generated_shortages/mwd_lower for figure 7d-e and 8b
+# os.chdir("../MLP_generated_shortages/mwd_higher/") # change directory to MLP_generated_shortages/mwd_lower for figure 7d-e and 8b (MWD range 300,000 to 500,000 acre-feet/year)
 
 result_S1 = pd.read_csv("param_values_26624_sobol_emulator_mwd_higher.csv_s1.csv", index_col = 0) # synthetic S1 results, change file name for mwd_lower outputs 
 result_ST = pd.read_csv("param_values_26624_sobol_emulator_mwd_higher.csv_sT.csv", index_col = 0) # synthetic ST results, change file name for mwd_lower outputs
